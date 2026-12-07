@@ -1,0 +1,46 @@
+{
+  "control": {
+    "calefaccion": 18.4,
+    "refrigeracion": 24.4,
+    "inicio": 6,
+    "fin": 18
+  },
+  "score": 0.8226580102568866,
+  "factible": true,
+  "ponderacion": "70/30",
+  "componentes": {
+    "energia_normalizada": 0.87715369,
+    "disconfort_normalizado": 0.695501424,
+    "peso_energia": 0.7,
+    "peso_confort": 0.3,
+    "score": 0.8226580102568866
+  },
+  "metricas": {
+    "energia_hvac_kwh": 37741.73626,
+    "energia_edificio_kwh": 279696.9846,
+    "temperatura_interior_media_c": 24.16861,
+    "pmv_medio": 0.02615,
+    "ppd_medio_pct": 9.71131,
+    "horas_zona_ocupadas": 88944,
+    "horas_zona_fuera_confort": 27489,
+    "horas_edificio_fuera_confort": 5070,
+    "personas_hora_fuera_confort": 171586.34718,
+    "fraccion_personas_hora_fuera": 0.2531267,
+    "registros": 8760,
+    "zonas_confort": 15
+  },
+  "referencia": {
+    "energia_hvac_kwh": 43027.50668,
+    "energia_edificio_kwh": 284982.75502,
+    "temperatura_interior_media_c": 23.69747,
+    "pmv_medio": -0.1137,
+    "ppd_medio_pct": 10.40987,
+    "horas_zona_ocupadas": 88944,
+    "horas_zona_fuera_confort": 34433,
+    "horas_edificio_fuera_confort": 3111,
+    "personas_hora_fuera_confort": 246708.84563,
+    "fraccion_personas_hora_fuera": 0.3639485,
+    "registros": 8760,
+    "zonas_confort": 15
+  }
+}
